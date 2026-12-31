@@ -5,52 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>복약 프로젝트</title>
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1420);--ink:light-dark(#2a1830,#f8eff5);--soft:light-dark(#6b5a70,#c5b3c8);--field:light-dark(#ffe9e2,#33202f);--line:light-dark(#e6d9e2,#4a3548);--accent:light-dark(#c8371b,#ff8f73);--deep:#4a1d4f}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
-a{color:inherit}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-h1,h2,h3,p,ul,ol{margin:0}
-h1{font-size:clamp(32px,5vw,52px);line-height:1.2;letter-spacing:-.03em;max-width:16em}
-h2{font-size:clamp(25px,3.2vw,34px);line-height:1.3;letter-spacing:-.02em;margin-bottom:22px}
-h3{font-size:18px;line-height:1.4}
-.band{padding-block:clamp(40px,6vw,76px);padding-inline:max(5vw,18px)}
-.in{max-width:1080px;margin:auto}
-.soft{color:var(--soft)}.lead{max-width:38em;margin-bottom:24px}
-nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);overflow-x:auto}
-nav div{display:flex;max-width:1080px;margin:auto;padding-inline:8px}
-nav a{flex:none;padding:12px;min-height:48px;text-decoration:none;font-size:15px;font-weight:600}
-.hero{background:var(--deep);color:#fff}
-.hero p{margin-top:18px;max-width:36em;color:#f3dfee}
-.after{list-style:none;padding:0;margin-top:40px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.after li{border-radius:18px;padding:20px;background:#6a3370}
-.after b{display:block;font-size:19px;line-height:1.4}
-.after span{display:block;margin-top:8px;font-size:15px;color:#f3dfee}
-.after li:first-child{background:#ffd9cc;color:#2a1830}.after li:first-child span{color:#5b3a4c}
-.field{background:var(--field)}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
-.three p{margin-top:8px}
-.steps{list-style:none;padding:0}
-.steps li{display:grid;grid-template-columns:8em 1fr;gap:6px 20px;padding:16px 0;border-top:1px solid var(--line)}
-.steps .now{color:var(--accent);font-weight:700}
-.rows>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:6px 32px;padding:20px 0;border-top:1px solid var(--line)}
-.rows small,.src{font-size:14px;color:var(--soft)}
-.rows small{display:block;margin-top:4px}
-.plain{padding-left:1.2em}.plain li{margin-bottom:8px}
-@media(max-width:760px){.after{grid-template-columns:1fr 1fr}.three,.rows>div{grid-template-columns:1fr}.three{gap:24px}}
-@media(max-width:420px){.after{grid-template-columns:1fr}.steps li{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav aria-label="페이지 메뉴"><div>
-<a href="#progress">진행 상황</a><a href="#plan">사업계획</a><a href="#papers">논문</a><a href="#interview">인터뷰</a><a href="#updates">업데이트</a>
-</div></nav>
-
+<nav class="site" aria-label="전체 메뉴"><div><a href="index.html" aria-current="page">처음</a><a href="plan.html">사업계획서</a><a href="interview.html">인터뷰</a><a href="papers.html">논문</a></div></nav>
 <main>
 <header class="band hero"><div class="in">
 <h1>약 알림이 울린 뒤에도 불편은 남습니다</h1>
-<p>우리는 약을 먹는 사람과 부모님을 걱정하는 가족이 실제로 겪는 불편을 찾고 있습니다. 아직 제품을 정하지 않았으며, 먼저 이야기를 듣는 단계입니다.</p>
+<p>우리는 약을 먹는 사람과 부모님을 걱정하는 가족이 실제로 겪는 불편을 찾고 있습니다. 지금은 인터뷰로 이야기를 들을 준비를 하고 있습니다.</p>
 <ol class="after" aria-label="알림 뒤에 생길 수 있는 일">
 <li><b>알림이 울린다</b><span>지금은 하던 일이 있다</span></li>
 <li><b>나중으로 미룬다</b><span>다시 떠올릴 계기가 없다</span></li>
@@ -59,61 +21,28 @@ nav a{flex:none;padding:12px;min-height:48px;text-decoration:none;font-size:15px
 </ol>
 </div></header>
 
-<section class="band" id="progress"><div class="in">
+<section class="band"><div class="in go">
+<h2>자료 보기</h2>
+<a href="plan.html"><b>사업계획서</b><span>문제, 추천하는 해결 방안, 시장, 수익, 일정과 예산</span><i>읽기</i></a>
+<a href="interview.html"><b>인터뷰와 설문</b><span>실제로 물어볼 질문 전체와 추천하는 진행 방법</span><i>읽기</i></a>
+<a href="papers.html"><b>논문 62편</b><span>출처와 주요 내용, 주제별 찾기</span><i>읽기</i></a>
+</div></section>
+
+<section class="band field" id="progress"><div class="in">
 <h2>지금은 인터뷰를 준비하고 있습니다</h2>
 <ol class="steps">
-<li><span class="soft">초안 작성</span><div><h3>문제와 방향 정리</h3><p class="soft">사업계획, 논문 1차 대조, 기존 서비스 비교, 인터뷰 질문지 초안을 만들었습니다.</p></div></li>
+<li><span class="soft">초안 작성</span><div><h3>문제와 방향 정리</h3><p class="soft">사업계획서, 논문 자료, 질문지 초안을 만들었습니다.</p></div></li>
 <li><span class="now">준비 중</span><div><h3>6~8명 인터뷰</h3><p class="soft">2027년 1월에 진행하는 것을 목표로 합니다.</p></div></li>
-<li><span class="soft">예정</span><div><h3>먼저 풀 문제 하나 선택</h3><p class="soft">반복해서 나온 불편을 기준으로 정합니다.</p></div></li>
+<li><span class="soft">예정</span><div><h3>먼저 풀 문제 하나 선택</h3><p class="soft">반복해서 나온 불편을 기준으로 추천안을 확정하거나 바꿉니다.</p></div></li>
 <li><span class="soft">예정</span><div><h3>작은 시험과 설문</h3><p class="soft">도움이 되는지 확인한 뒤 제품 개발 여부를 결정합니다.</p></div></li>
 </ol>
 </div></section>
 
-<section class="band field" id="plan"><div class="in">
-<h2>세 사람의 불편은 서로 다릅니다</h2>
-<p class="lead">아래는 앞으로 확인할 가설입니다.</p>
-<div class="three">
-<div><h3>약을 먹는 나</h3><p>알림을 미루거나 끈 뒤 잊습니다. 기록하는 일도 번거롭습니다.</p></div>
-<div><h3>부모님</h3><p>약이 많아 헷갈릴 수 있습니다. 그래도 익숙한 방식을 지키고 싶을 수 있습니다.</p></div>
-<div><h3>따로 사는 자녀</h3><p>약과 건강 상황이 궁금하지만, 자주 묻는 것이 부담될까 걱정합니다.</p></div>
-</div>
-</div></section>
-
-<section class="band"><div class="in">
-<h2>이 원칙은 꼭 지킵니다</h2>
-<ul class="plain">
-<li>기록이 없다고 해서 약을 안 먹었다고 판단하지 않습니다.</li>
-<li>약을 더 먹거나 끊으라고 권하지 않습니다. 의사나 약사에게 확인하도록 안내합니다.</li>
-<li>가족에게 무엇을 보여줄지는 약을 드시는 본인이 정합니다.</li>
-</ul>
-</div></section>
-
-<section class="band field" id="papers"><div class="in">
-<h2>연구는 알림만으로 충분하지 않을 수 있다고 말합니다</h2>
-<div class="rows">
-<div><h3>문자 알림은 도움이 될 수 있습니다</h3><p>연구 16편을 모은 분석에서 복약 순응이 개선됐습니다. 다만 기간이 짧은 연구가 많았습니다.<small>만성질환 성인 2,742명 · <a href="https://doi.org/10.1001/jamainternmed.2015.7667">Thakkar 2016</a></small></p></div>
-<div><h3>알림을 더해도 차이가 없던 연구도 있습니다</h3><p>알림 기능을 켠 사람은 79%, 알림 없이 기록 기기만 쓴 사람은 78%였습니다.<small>심부전 노인 60명 · <a href="https://doi.org/10.1177/1357633X14541039">Goldstein 2014</a></small></p></div>
-<div><h3>필요한 순간의 알림이 유망합니다</h3><p>상황에 맞춘 알림은 92.3%, 정해진 시각의 알림은 73.5%였습니다. 참가자가 적어 더 확인해야 합니다.<small>노인 10명, 비타민C · <a href="https://doi.org/10.1089/tmj.2009.0033">Hayes 2009</a></small></p></div>
-<div><h3>기록과 실제 복용은 다를 수 있습니다</h3><p>스스로 답한 복약 순응도가 기기로 측정한 값보다 평균 14.9% 높았습니다.<small>비교 연구 41편 · <a href="https://doi.org/10.2165/11537400-000000000-00000">Shi 2010</a></small></p></div>
-</div>
-<p class="src">수치는 PubMed 초록과 공개 원문으로 1차 대조했습니다. 유료 전문은 추가 확인이 필요합니다.</p>
-</div></section>
-
-<section class="band" id="interview"><div class="in">
-<h2>의견보다 최근에 있었던 일을 듣습니다</h2>
-<p class="lead">한 분당 20~30분이며, 약 이름이나 병명은 말하지 않아도 됩니다.</p>
-<div class="three">
-<div><h3>본인이 약을 드시는 분</h3><p>최근 약을 놓치거나 헷갈린 날, 무슨 일이 있었나요?</p></div>
-<div><h3>부모님을 챙기는 분</h3><p>최근 한 달 동안 부모님의 약이나 건강 때문에 어떤 일을 하셨나요?</p></div>
-<div><h3>부모님</h3><p>자녀가 알면 좋은 것과 알리고 싶지 않은 것은 무엇인가요?</p></div>
-</div>
-</div></section>
-
-<section class="band field" id="updates"><div class="in">
+<section class="band" id="updates"><div class="in">
 <h2>업데이트</h2>
 <ol class="steps">
-<li><time datetime="2026-12-31" class="soft">2026.12.31</time><div><h3>논문 근거와 질문을 다듬었습니다</h3><p class="soft">논문 수치를 공개 자료와 대조하고, 기능보다 실제로 막힌 순간을 묻도록 질문을 고쳤습니다.</p></div></li>
-<li><time datetime="2026-12-31" class="soft">2026.12.31</time><div><h3>방향을 다시 정리했습니다</h3><p class="soft">특정 해결책보다 실제 불편을 먼저 확인하기로 하고, 인터뷰 질문지 초안을 만들었습니다.</p></div></li>
+<li><time datetime="2026-12-31" class="soft">2026.12.31</time><div><h3>사업계획서, 질문지, 논문 전체를 공개했습니다</h3><p class="soft">제출 형식의 사업계획서와 추천안을 정리하고, 논문 62편의 출처와 주요 내용을 볼 수 있게 했습니다.</p></div></li>
+<li><time datetime="2026-12-31" class="soft">2026.12.31</time><div><h3>방향을 다시 정리했습니다</h3><p class="soft">특정 해결책보다 실제 불편을 먼저 확인하기로 했습니다.</p></div></li>
 </ol>
 <p class="src">이 페이지는 의료 조언을 제공하지 않습니다.</p>
 </div></section>
